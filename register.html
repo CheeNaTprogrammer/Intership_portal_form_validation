@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Internship Registration</title>
+
+    <script src="validation.js"></script>
+</head>
+
+<body>
+
+<h2>Internship Registration Form</h2>
+
+<form id="registrationForm"
+      method="POST"
+      action="register.php"
+      enctype="multipart/form-data"
+      onsubmit="return validateForm()">
+
+    Student ID:
+    <input type="text" id="student_id" name="student_id">
+    <br><br>
+
+    Full Name:
+    <input type="text" id="full_name" name="full_name">
+    <br><br>
+
+    Email:
+    <input type="email"
+           id="email"
+           name="email"
+           onblur="checkEmailAvailability()">
+    <span id="emailStatus"></span>
+    <br><br>
+
+    Password:
+    <input type="password" id="password" name="password">
+    <br><br>
+
+    Confirm Password:
+    <input type="password" id="confirm_password"
+           name="confirm_password">
+    <br><br>
+
+    CNIC:
+    <input type="text" id="cnic" name="cnic">
+    <br><br>
+
+    Phone:
+    <input type="text" id="phone" name="phone">
+    <br><br>
+
+    CGPA:
+    <input type="text" id="cgpa" name="cgpa">
+    <br><br>
+
+    Department:
+    <select id="department" name="department">
+        <option value="">Select</option>
+        <option value="BCS">BCS</option>
+        <option value="BSE">BSE</option>
+        <option value="BIT">BIT</option>
+    </select>
+
+    <br><br>
+
+    Resume Upload:
+    <input type="file" id="resume" name="resume">
+
+    <br><br>
+
+    <input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
